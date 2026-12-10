@@ -1,4 +1,4 @@
-# GuardBoost · Team 10 · Zero to Hero
+# GuardBoost · Team 10 · Pro
 
 GuardBoost builds workouts around the time, space, and equipment young basketball players have.
 
